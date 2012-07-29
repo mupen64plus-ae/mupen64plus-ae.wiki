@@ -1,0 +1,1 @@
+Welcome to the mupen64plus-ae wiki!
