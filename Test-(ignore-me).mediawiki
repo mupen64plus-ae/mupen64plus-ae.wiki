@@ -1,0 +1,12 @@
+http://en.wikipedia.org/wiki/Help:Table
+
+{| class="wikitable"
+|-
+! Header text !! Header text !! Header text
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|-
+| Example || Example || Example
+|}
