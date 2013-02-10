@@ -1,0 +1,1 @@
+![Input Architecture](http://jesusfuck.me/di/9GD5/InputArchitecture.png)
