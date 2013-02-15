@@ -1,1 +1,1 @@
-![Input Architecture](http://jesusfuck.me/di/9GD5/InputArchitecture.png)
+![Input Architecture UML Diagram](https://raw.github.com/paulscode/mupen64plus-ae/master/doc/InputArchitecture.png)
