@@ -1,8 +1,8 @@
-### Developer Related
+### Developer Help
 
 [Pulling the Transifex translations with Cygwin] (https://github.com/paulscode/mupen64plus-ae/wiki/%5BDevelopers%5D-Pulling-the-Transifex-translations-with-Cygwin)
 
-### UML Diagrams (Note that these may not be 1-1 representations of the current source code)
+### UML Diagrams
 
 [GameActivity](https://github.com/paulscode/mupen64plus-ae/wiki/GameActivity)
 
