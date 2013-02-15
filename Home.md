@@ -4,7 +4,7 @@
 
 ### UML Diagrams
 
-[Game Activity](https://github.com/paulscode/mupen64plus-ae/wiki/GameActivity)
-
 [Input Architecture] (https://github.com/paulscode/mupen64plus-ae/wiki/InputArchitecture)
+
+[Game Activity](https://github.com/paulscode/mupen64plus-ae/wiki/GameActivity)
 
