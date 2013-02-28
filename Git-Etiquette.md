@@ -5,5 +5,16 @@
    - [gles2glide64] (https://bitbucket.org/richard42/mupen64plus-video-glide64mk2)
    - [audio-sdl] (https://bitbucket.org/richard42/mupen64plus-audio-sdl)
    - [rsp-hle] (https://bitbucket.org/richard42/mupen64plus-rsp-hle)
-* Create branches for experimental work and major new features.
-* When committing a bugfix, commit the entire bugfix and nothing but the bugfix.  This facilitates cherry-picking.
+* Branching
+   - Create branches for experimental work and major new features.
+* Commits
+   - Commits should represent one logical change to the application.  This is especially important with bugfixes. **Commit the entire bugfix and nothing but the bugfix**, so that it is easy to cherry-pick between branches.
+   - Every commit should build.  If this isn't possible, the title should say "UNBUILDABLE" and the description message should explain why.  This makes it easier to use git-bisect and is just good etiquette.
+* Commit messages
+   - Format
+       - one-line title, **72 characters max**
+       - empty line
+       - multi-line description, preferably hard-wrapped at 72 characters
+   - The title should be informative
+   
+
