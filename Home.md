@@ -10,6 +10,8 @@
 
 ### UML Diagrams
 
+[Input Architecture] (master/doc/InputArchitecture.png)
+
 [Input Architecture] (wiki/InputArchitecture)
 
 [Game Activity](wiki/GameActivity)
