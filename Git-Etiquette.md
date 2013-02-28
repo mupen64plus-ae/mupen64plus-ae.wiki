@@ -7,6 +7,7 @@
    - [rsp-hle] (https://bitbucket.org/richard42/mupen64plus-rsp-hle)
 * Branching
    - Create branches for experimental work and major new features.
+   - This is especially important for changes with upstream implications.
 * Commits
    - Commits should represent one logical change to the application.  This is especially important with bugfixes. **Commit the entire bugfix and nothing but the bugfix**, so that it is easy to cherry-pick between branches.
    - Every commit should build.  If this isn't possible, the title should say "UNBUILDABLE" and the description message should explain why.  This makes it easier to use git-bisect and is just good etiquette.
