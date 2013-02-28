@@ -1,16 +1,16 @@
 ### Developer Guidance
 
-[Git Etiquette] (Git-Etiquette)
+[Git Etiquette] (wiki/Git-Etiquette)
 
 ### Developer Help
 
-[Core API v1.0] (Mupen64plus-v2.0-core-api-v1.0)
+[Core API v1.0] (wiki/Mupen64plus-v2.0-core-api-v1.0)
 
-[Pulling the Transifex translations with Cygwin] (Pulling-the-Transifex-translations-with-Cygwin)
+[Pulling the Transifex translations with Cygwin] (wiki/Pulling-the-Transifex-translations-with-Cygwin)
 
 ### UML Diagrams
 
-[Input Architecture] (InputArchitecture)
+[Input Architecture] (wiki/InputArchitecture)
 
-[Game Activity](GameActivity)
+[Game Activity](wiki/GameActivity)
 
