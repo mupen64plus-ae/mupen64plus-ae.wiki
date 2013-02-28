@@ -1,4 +1,4 @@
-* Before committing anything to the ./jni/ folder, carefully consider whether those changes belong in the upstream repositories.  If so, the changes should be pushed upstream using a pull request to [Richard](https://bitbucket.org/richard42).  If in doubt, please ask.
+* Before committing anything to the ./jni/ folder, carefully consider whether those changes belong in the upstream repositories.  If so, the changes should be pushed upstream using a pull request to [Richard](https://bitbucket.org/richard42).  If in doubt, [please ask] (http://www.paulscode.com/forum/index.php?board=16.0).
    - [core] (https://bitbucket.org/richard42/mupen64plus-core)
    - [front-end] (https://bitbucket.org/richard42/mupen64plus-ui-console)
    - [gles2rice] (https://bitbucket.org/richard42/mupen64plus-video-rice)
