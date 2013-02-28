@@ -18,8 +18,8 @@
        - multi-line description (optional), preferably hard-wrapped at 72 characters
    - The title should be informative and use a prefix to simplify browsing.  Some prefix examples:
        - **front:** Changes to Android/Java front-end and structural changes to xml
-       - **res:** Changes to resources, e.g. string tweaks and icon changes
        - **core, audio-sdl, gles2rice, etc:** Changes to a native library.
+       - **res:** Changes to resources, e.g. string tweaks and icon changes
        - **assets:** Changes to assets folder
        - **cleanup:** Purely cosmetic changes to the source, logic not altered
        - **doc:** Changes to documentation folder
