@@ -17,7 +17,7 @@
        - empty line
        - multi-line description (optional), preferably hard-wrapped at 72 characters
    - The title should be informative and use a prefix to simplify browsing.  Some prefix examples:
-       - **front:** Changes to Android/Java front-end and structural changes to xml
+       - **front:** Changes to Android/Java front-end and/or structural changes to xml
        - **core, audio-sdl, gles2rice, etc:** Changes to a native library.
        - **res:** Changes to resources, e.g. string tweaks and icon changes
        - **assets:** Changes to assets folder
