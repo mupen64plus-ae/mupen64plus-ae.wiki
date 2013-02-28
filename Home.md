@@ -1,3 +1,7 @@
+### Developer Guidance
+
+[Git Etiquette] (https://github.com/paulscode/mupen64plus-ae/wiki/)
+
 ### Developer Help
 
 [Core API v1.0] (https://github.com/paulscode/mupen64plus-ae/wiki/Mupen64plus-v2.0-core-api-v1.0)
