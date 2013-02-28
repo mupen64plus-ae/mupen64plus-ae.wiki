@@ -10,8 +10,6 @@
 
 ### UML Diagrams
 
-[Input Architecture] (https://raw.github.com/paulscode/mupen64plus-ae/master/doc/InputArchitecture.png)
-
 [Input Architecture] (wiki/InputArchitecture)
 
 [Game Activity](wiki/GameActivity)
