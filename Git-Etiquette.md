@@ -7,7 +7,7 @@
    - [rsp-hle] (https://bitbucket.org/richard42/mupen64plus-rsp-hle)
 * Branching
    - Create branches for experimental work and major new features.
-   - This is especially important for changes with upstream implications.
+   - This is especially important for changes that have upstream implications.
 * Commits
    - Commits should represent one logical change to the application.  This is especially important with bugfixes. **Commit the entire bugfix and nothing but the bugfix**, so that it is easy to cherry-pick between branches.
    - Every commit should build.  If this isn't possible, the title should say "UNBUILDABLE" and the description message should explain why.  This makes it easier to use git-bisect and is just good etiquette.
@@ -15,12 +15,14 @@
    - Format
        - one-line title, **72 characters max**
        - empty line
-       - multi-line description, preferably hard-wrapped at 72 characters
+       - multi-line description (optional), preferably hard-wrapped at 72 characters
    - The title should be informative and use a prefix to simplify browsing.  Some prefix examples:
        - **front:** Changes to Android/Java front-end and structural changes to xml
        - **res:** Changes to resources, e.g. string tweaks and icon changes
        - **core, audio-sdl, gles2rice, etc:** Changes to a native library.
+       - **assets:** Changes to assets folder
        - **cleanup:** Purely cosmetic changes to the source, logic not altered
        - **doc:** Changes to documentation folder
+       - etc.
    
 
