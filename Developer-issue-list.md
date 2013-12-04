@@ -1,21 +1,20 @@
 ## Devices
-* [Adreno 320](adreno-320)
+### Adreno 320
 
 ## Games
-* [Doom 64](doom-64)
-* [LoZ: MM](loz-mm)
-* [LoZ: OoT](loz-oot)
+### Doom 64
+### LoZ: MM
+### LoZ: OoT
 
 ## Video
-* General
-* gles2glide64
-* gles2rice
-* gles2n64
+### gles2glide64
+### gles2rice
+### gles2n64
 
 ## Core
-* Dynarec
-* Other
+### Dynarec
+### Other
 
 ## Other
-* Input
-* Audio
+### Input
+### Audio
