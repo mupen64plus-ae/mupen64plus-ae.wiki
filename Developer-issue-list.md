@@ -1,5 +1,3 @@
-# Outstanding Issues
-
 ## Devices
 * Adreno-320
 
