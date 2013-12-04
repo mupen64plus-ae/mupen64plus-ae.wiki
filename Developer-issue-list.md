@@ -1,10 +1,15 @@
+# BY USER CONDITION
+## Games
+### Donkey Kong 64
+* [Donkey Kong 64 collision detection doesn't work](bug-dk64-collision-detection)
+
 ## Devices
 ### Adreno 320
 * [Video rotated 90 deg CCW](adreno-glide-video-rotated)
 
-## Games
-### Donkey Kong 64
-* [Donkey Kong 64 collision detection doesn't work](bug-dk64-collision-detection)
+## Android Version
+### KitKat
+* [Video rotated 90 deg CCW](adreno-glide-video-rotated)
 
 ### Doom 64
 ### LoZ: MM
@@ -16,6 +21,7 @@
 ### Perfect Dark
 * Spy cam doesn't work
 
+# BY CODE LOCATION
 ## Video
 ### gles2glide64
 * [Video rotated 90 deg CCW](adreno-glide-video-rotated)
