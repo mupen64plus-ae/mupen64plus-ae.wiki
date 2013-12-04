@@ -1,7 +1,7 @@
 # BY USER CONDITION
 ## Games
 ### Donkey Kong 64
-* [Broken collision detection](dk64-collision-detection)
+* [Broken collision detection (dynarec)](dk64-dynarec-collision-detection)
 
 ## Devices
 ### Adreno 320
@@ -33,7 +33,7 @@
 
 ## Core
 ### Dynarec
-* [Broken DK64 collision detection](dk64-collision-detection)
+* [Broken collision detection (dk64)](dk64-dynarec-collision-detection)
 
 ### Other
 
