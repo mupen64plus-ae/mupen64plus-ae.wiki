@@ -5,18 +5,18 @@
 
 ## Devices
 ### Adreno 320
-* [Video rotated 90 deg CCW](adreno-glide-kitkat-video)
+* [Video rotated 90 deg CCW (glide-kitkat)](adreno320-glide-kitkat-video-rotated)
 
 ## Android Version
 ### KitKat
-* [Video rotated 90 deg CCW](adreno-glide-kitkat-video)
+* [Video rotated 90 deg CCW (adreno320-glide)](adreno320-glide-kitkat-video-rotated)
 
 ### Doom 64
 ### LoZ: MM
-* [Broken minimap arrows](loz-minimap-arrows)
+* [Broken minimap arrows (rice)](loz-rice-minimap-arrows)
 
 ### LoZ: OoT
-* [Broken minimap arrows](loz-minimap-arrows)
+* [Broken minimap arrows (rice)](loz-rice-minimap-arrows)
 
 ### Perfect Dark
 * [Broken spy cam](perfectdark-spycam)
@@ -24,10 +24,10 @@
 # BY CODE LOCATION
 ## Video
 ### gles2glide64
-* [Video rotated 90 deg CCW](adreno-glide-kitkat-video)
+* [Video rotated 90 deg CCW (adreno320-kitkat)](adreno320-glide-kitkat-video-rotated)
 
 ### gles2rice
-* [Broken minimap arrows](loz-minimap-arrows)
+* [Broken minimap arrows (LoZ)](loz-rice-minimap-arrows)
 
 ### gles2n64
 
