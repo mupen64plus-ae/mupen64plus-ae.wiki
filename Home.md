@@ -1,14 +1,6 @@
 ### Outstanding Issues
 
-[Devices] (wiki/bug/game)
-
-[Games] (wiki/bug/game)
-
-[Video] (wiki/bug/video)
-
-[Core] (wiki/bug/core)
-
-[Other] (wiki/bug/input)
+[Developer Issue List] (wiki/Developer-Issue-List)
 
 ### Developer Guidance
 
