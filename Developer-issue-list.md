@@ -1,10 +1,10 @@
 ## Devices
-* Adreno-320
+* [Adreno 320](adreno-320)
 
 ## Games
-* Doom 64
-* LoZ: MM
-* LoZ: OoT
+* [Doom 64](doom-64)
+* [LoZ: MM](loz-mm)
+* [LoZ: OoT](loz-oot)
 
 ## Video
 * General
