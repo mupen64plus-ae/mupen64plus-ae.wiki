@@ -1,23 +1,23 @@
 ### Outstanding Issues
 
-[Devices] (wiki/Bugs-Devices)
+[Devices]
 * Adreno-320
 
-[Games] (wiki/Bugs-Games)
-* LoZ: OoT
-* LoZ: MM
+[Games]
 * Doom 64
+* LoZ: MM
+* LoZ: OoT
 
-[Video] (wiki/Bugs-Video)
-* General (all plugins)
+[Video]
+* General
 * gles2glide64
 * gles2rice
 * gles2n64
 
-[Core] (wiki/Bugs-Core)
+[Core]
 * Dynarec
 * Other
 
-[Other] (wiki/Bugs-Other)
+[Other]
 * Input
 * Audio
