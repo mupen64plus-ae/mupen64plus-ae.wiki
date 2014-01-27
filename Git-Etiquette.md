@@ -1,10 +1,10 @@
-* Before committing anything to the ./jni/ folder, carefully consider whether those changes belong in the upstream repositories.  If so, the changes should be pushed upstream using a pull request to [Richard](https://bitbucket.org/richard42).  If in doubt, [please ask] (http://www.paulscode.com/forum/index.php?board=16.0).
-   - [core] (https://bitbucket.org/richard42/mupen64plus-core)
-   - [front-end] (https://bitbucket.org/richard42/mupen64plus-ui-console)
-   - [gles2rice] (https://bitbucket.org/richard42/mupen64plus-video-rice)
-   - [gles2glide64] (https://bitbucket.org/richard42/mupen64plus-video-glide64mk2)
-   - [audio-sdl] (https://bitbucket.org/richard42/mupen64plus-audio-sdl)
-   - [rsp-hle] (https://bitbucket.org/richard42/mupen64plus-rsp-hle)
+* Before committing anything to the ./jni/ folder, carefully consider whether those changes belong in the upstream repositories.  If so, the changes should be pushed upstream using a pull request to [Mupen64Plus](http://github.com/mupen64plus).  If in doubt, [please ask] (http://www.paulscode.com/forum/index.php?board=16.0).
+   - [mupen64plus-audio-sdl] (http://github.com/mupen64plus/mupen64plus-audio-sdl)
+   - [mupen64plus-core] (http://github.com/mupen64plus/mupen64plus-core)
+   - [mupen64plus-rsp-hle] (http://github.com/mupen64plus/mupen64plus-rsp-hle)
+   - [mupen64plus-ui-console] (http://github.com/mupen64plus/mupen64plus-ui-console)
+   - [mupen64plus-video-glide64mk2] (http://github.com/mupen64plus/mupen64plus-video-glide64mk2)
+   - [mupen64plus-video-rice] (http://github.com/mupen64plus/mupen64plus-video-rice)
 * Branching
    - Create branches for experimental work and major new features.
    - This is especially important for changes that have upstream implications.
@@ -18,7 +18,7 @@
        - multi-line description (optional), preferably hard-wrapped at 72 characters
    - The title should be informative and use a prefix to simplify browsing.  Some prefix examples:
        - **front:** Changes to Android/Java front-end and/or structural changes to xml
-       - **core, audio-sdl, gles2rice, etc:** Changes to a native library.
+       - **audio-sdl, core, rsp-hle, ui-console, glide, rice, etc:** Changes to a native library.
        - **res:** Changes to resources, e.g. string tweaks and icon changes
        - **assets:** Changes to assets folder
        - **cleanup:** Purely cosmetic changes to the source, logic not altered
