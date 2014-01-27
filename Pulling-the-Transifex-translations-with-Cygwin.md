@@ -11,7 +11,7 @@
 5. Configure transifex client by typing
     * `tx init`
 
-To confirm proper setup, navigate to your mupen64plus-ae working directory and type
+To confirm proper setup, navigate to the tools directory in your mupen64plus-ae working directory and type
 * `git status`
 * `tx status`
 
