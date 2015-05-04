@@ -1,7 +1,3 @@
-### Outstanding Issues
-
-[Developer Issue List] (wiki/Developer-Issue-List)
-
 ### Developer Guidance
 
 [Git Etiquette] (wiki/Git-Etiquette)
